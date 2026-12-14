@@ -1,0 +1,50 @@
+analysis,item_path,item_type,manuscript_figure,manuscript_section
+01_preprocessing_QC,analyses/01_preprocessing_QC/scripts/221104_ATAC_signal_around_TSS_linechart.R,script,Methods / QC,ATAC QC
+01_preprocessing_QC,analyses/01_preprocessing_QC/scripts/221104_get_reads_from_Arrow_fragment_size_distribution.R,script,Methods / QC,ATAC QC
+01_preprocessing_QC,analyses/01_preprocessing_QC/scripts/221104_Macs2_call_peaks.sh,script,Methods / QC,Peak calling (human)
+01_preprocessing_QC,analyses/01_preprocessing_QC/scripts/221104_Macs2_call_peaks_mouse.sh,script,Methods / QC,Peak calling (mouse)
+01_preprocessing_QC,analyses/01_preprocessing_QC/scripts/221104_peak_distribution_QC.R,script,Methods / QC,ATAC QC
+01_preprocessing_QC,analyses/01_preprocessing_QC/scripts/221104_scan_promoter_region.sh,script,Methods / QC,Promoter annotation
+01_preprocessing_QC,analyses/01_preprocessing_QC/scripts/ScanSelfBW_100bp.py,script,Methods / QC,Genome track
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/10x_scRNA_seurat.md,workflow_doc,Methods / Fig 1A,"RNA QC, normalization, and clustering"
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/10xMultiome_data_process.md,workflow_doc,Methods / Fig 1A,Cell Ranger ARC preprocessing
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/10xMultiome_extract_CountMatrix.md,workflow_doc,Methods / Fig 1A,Count matrix extraction and barcode filtering
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/10xMultiome_PDX_data_process.md,workflow_doc,Methods / Fig 1A,PDX mixed-species Cell Ranger ARC processing
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/ArchR_workflow.md,workflow_doc,Methods / Fig 1A,"ATAC QC, LSI, and peak calling"
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/self_multimodal_analysis.md,workflow_doc,Methods / Fig 1A,End-to-end ArchR + Seurat multimodal workflow
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/Seurat_multimodal_all_human_combined_analysis.md,workflow_doc,Fig 2A,All-human combined clustering and similarity
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/Seurat_multimodal_analysis.md,workflow_doc,Methods / Fig 1B-K,"WNN clustering, marker genes, marker peaks, and motifs"
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/Seurat_multimodal_multi_projects_combined_analysis.md,workflow_doc,Methods / Fig 2A,Combined multi-project multimodal clustering
+01_preprocessing_QC,analyses/01_preprocessing_QC/workflow_docs/Seurat_RNA_multi_projects_combined_analysis.md,workflow_doc,Fig 2A,All-human RNA combined correlation and Jaccard analysis
+02_clustering_markers,analyses/02_clustering_markers/scripts/220518_comprehensive_visualization.R,script,Fig 1B-K,Clustering/marker visualization
+02_clustering_markers,analyses/02_clustering_markers/scripts/220630_marker_gene_summary.R,script,Fig 1H-I,Signature gene summary
+02_clustering_markers,analyses/02_clustering_markers/scripts/220630_marker_motif_summary.R,script,"Fig 1J-K, Supp Fig 1",Marker TF summary
+02_clustering_markers,analyses/02_clustering_markers/scripts/220714_super_cluster_umap.R,script,Fig 1B/E,Super-cluster UMAP
+02_clustering_markers,analyses/02_clustering_markers/scripts/221021_motif_deviation_barplot_by_cluster.R,script,Supp Fig 1,Motif deviation barplots
+02_clustering_markers,analyses/02_clustering_markers/scripts/251210_tumor_cluster_composition.R,script,Fig 1C-D/F-G,Cluster composition
+02_clustering_markers,analyses/02_clustering_markers/scripts/260613_percentage_stacked_bar_plot.R,script,Fig 1C-D/F-G,Cluster composition
+02_clustering_markers,analyses/02_clustering_markers/workflow_docs/10x_scRNA_seurat_marker_profiling.md,workflow_doc,Fig 1B-K / Supp Fig 1,Marker gene and marker TF profiling
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/220414_2genelists_overlap.R,script,Fig 2D,Gene overlap/Venn
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/220415_cluster_pairwise_tf_jaccard_index.R,script,Supp Fig 2A,TF Jaccard
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/220601_KEGG_pathways_genes.R,script,Supp Fig 2C-D,KEGG pathway deviation
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/220602_functional_enrichment_singature_gene.R,script,"Fig 2B-C, Supp Fig 3",Functional enrichment signature genes
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/220624_cluster_pairwise_expression_correlation.R,script,Fig 2A,Pearson correlation
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/220624_cluster_pairwise_signature_gene_jaccard_index.R,script,Supp Fig 2A,Jaccard index
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/220914_cluster_pairwise_venn_plot.R,script,Fig 2D-I,Pairwise Venn (genes/TFs)
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/241216_clusterProfiler_multiple_gene_lists.R,script,"Fig 2B-C, Supp Fig 3",GO/KEGG multiple gene lists
+03_cluster_similarity_enrichment,analyses/03_cluster_similarity_enrichment/scripts/260613_gene_lists_overlap_venn.R,script,Fig 2D-I,Proportional Venn
+04_bartsc_key_regulators,analyses/04_bartsc_key_regulators/scripts/230810_BARTsc_multiome.R,script,Supp Fig 4,BARTsc ATAC input
+04_bartsc_key_regulators,analyses/04_bartsc_key_regulators/scripts/251218_BARTsc_human_cells.R,script,Supp Fig 4A,BARTsc key regulators
+04_bartsc_key_regulators,analyses/04_bartsc_key_regulators/scripts/260116_BARTsc_key_regulators_rank_scatter_plot.R,script,Supp Fig 4A,Key regulator rank scatter
+04_bartsc_key_regulators,analyses/04_bartsc_key_regulators/scripts/260204_TF_based_functional_enrichment_366.R,script,Supp Fig 4B-M,TF-target GO/KEGG (366)
+04_bartsc_key_regulators,analyses/04_bartsc_key_regulators/scripts/260204_TF_based_functional_enrichment_395.R,script,Supp Fig 4B-M,TF-target GO/KEGG (395)
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/230323_slingshot_customized_RD.R,script,Fig 3A/F,Slingshot trajectories
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/230510_tradeSeq_global.R,script,Methods,tradeSeq global test
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/230510_tradeSeq_lineage.R,script,"Fig 3B/G, Supp Fig 5",tradeSeq lineage association
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/230705_dynamic_genes_clusterProfilter_GO_term.R,script,Fig 3D-E/I-J,Dynamic gene GO
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/230824_tradeSeq_lineage_with_ChromVAR.R,script,Supp Fig 6,tradeSeq + chromVAR
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/230914_dynamic_genes_clusterProfilter_KEGG_reactome.R,script,Supp Fig 3,Dynamic gene KEGG/Reactome
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/231115_tradeSeq_lineage_visualization.R,script,"Fig 3B-C/G-H, Supp Fig 5",Lineage visualization
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/260416_dynamic_genes_combined_group_GO_cross_samples.R,script,Fig 3D-E/I-J,Combined group GO
+05_trajectory_analysis,analyses/05_trajectory_analysis/scripts/260616_dynamic_genes_GO_cross_sample_main_figures.R,script,Fig 3D-E/I-J,Cross-sample GO main figures
+06_gene_of_interest,analyses/06_gene_of_interest/scripts/260315_tradeSeq_lineage_visualization_cross_samples.R,script,Fig 4A-C,Gene-of-interest pseudotime

@@ -1,0 +1,20 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Legacy manifests (kept locally, not part of submission)
+MANIFEST_scripts.csv
+MANIFEST_docs.csv
+MANIFEST_workflow_scripts.csv
