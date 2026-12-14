@@ -1,6 +1,6 @@
 # PDAC PDX single-cell multiome analysis code
 
-This repository is a curated, non-destructive copy of the analysis code used for the manuscript of **Single Cell multiomic analysis identifies potential drivers of metastasis in two pancreatic cancer patient derived xenograft tumors**. 
+This repository includes the analysis code used for the manuscript of **Single Cell multiomic analysis identifies potential drivers of metastasis in two pancreatic cancer patient derived xenograft tumors**. 
 
 ## Selected analyses
 
